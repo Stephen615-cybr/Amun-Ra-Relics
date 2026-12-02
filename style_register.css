@@ -1,0 +1,4 @@
+.register-container{max-width:560px;margin:0 auto;background:rgba(14,11,7,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:34px;border:1px solid var(--gold);border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.7),0 0 40px rgba(212,175,55,.12);animation:rise .8s var(--ease)}
+.register-container::before{content:"Join the Dynasty";display:block;text-align:center;font-family:'Cinzel',serif;font-size:1.4rem;color:var(--gold2);margin-bottom:20px;letter-spacing:2px}
+.form-check-label{color:var(--ink)}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
