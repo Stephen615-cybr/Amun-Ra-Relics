@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 80"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3a1"/><stop offset=".55" stop-color="#d4af37"/><stop offset="1" stop-color="#8c6d1f"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"><ellipse cx="36" cy="26" rx="11" ry="14"/><path d="M36 40 V70 M22 50 H50"/></g>
+<circle cx="36" cy="26" r="3.2" fill="#d4af37"/>
+<text x="68" y="38" font-family="Cinzel,Georgia,serif" font-weight="700" font-size="25" fill="url(#g)" letter-spacing="2">AMUN-RA</text>
+<text x="69" y="62" font-family="Cinzel,Georgia,serif" font-size="15" fill="#d9c58c" letter-spacing="9">RELICS</text></svg>
